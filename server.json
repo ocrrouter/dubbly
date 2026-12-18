@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.dubbly/dubbly",
+  "title": "Dubbly",
+  "description": "English podcasts in your language: find episodes, dubbed languages, bilingual transcripts.",
+  "version": "0.1.0",
+  "websiteUrl": "https://dubbly.ai",
+  "repository": {
+    "url": "https://github.com/ocrrouter/dubbly",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dubbly.ai/api/mcp"
+    }
+  ]
+}

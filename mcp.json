@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "dubbly": {
+      "url": "https://dubbly.ai/api/mcp"
+    }
+  }
+}
